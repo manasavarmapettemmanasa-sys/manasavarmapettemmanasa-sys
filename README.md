@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Manasa! 👋
 
-<!--
-**manasavarmapettemmanasa-sys/manasavarmapettemmanasa-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Data Science Graduate
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst passionate about transforming data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+- Python
+- SQL and MySQL
+- Power BI
+- Tableau
+- Microsoft Excel
+- Data Analysis and Visualization
+
+📊 Projects
+
+1. Zippto Night Owl Analytics
+- Analyzed night-time grocery delivery performance and business profitability.
+- Worked with SQL, Python, A/B testing, unit economics and forecasting.
+
+2. FMCG Sales Analysis
+- Analyzed 27,971 sales records.
+- Developed KPIs and dashboards to identify sales trends and business insights.
+
+🎯 Career Goal
+Seeking opportunities to apply my analytical and technical skills to solve real-world business problems.
+
+🤝 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/manasa-varma-972b692a2
+- GitHub: https://github.com/manasavarmapettemmanasa-sys
